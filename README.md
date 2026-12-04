@@ -1,60 +1,55 @@
 <p align="center">
-  <img src="assets/arbalestor-header.svg" alt="arbalestor — Games. Tools. Useful software." width="100%" />
+  <img src="assets/arbalestor-header.svg" alt="arbalestor — Mechanical engineer and multidisciplinary developer" width="100%" />
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="README.es.md">Español</a>
 </p>
 
-I build games, data tools, and practical applications. My work spans gameplay systems, desktop software, web interfaces, and Android prototypes, with a recurring interest in how data and automation make them easier to develop and use.
+## Building practical technology across disciplines
 
-I care about responsive interaction, clear interfaces, and small systems that work together. I prefer testing a playable or usable version early, then improving it through feedback.
+I'm a mechanical engineer and multidisciplinary developer working at the intersection of **engineering, software and automation**.
 
-### Current focus · Game development
+My background in mechanical design, CAD and technical operations shapes how I approach software: understand the problem, model the system, build something usable and improve it through real feedback. I came into development through practical needs, and continue to explore new domains when they offer a better way to solve a problem or build a product.
 
-I'm developing a **fantasy arena-survivor in Godot**, working on gameplay systems and the tools needed to test and improve them.
+### What I work on
 
-- **Gameplay:** combat, enemy behavior, progression, and upgrades.
-- **Data & telemetry:** configurable systems and Supabase-backed run telemetry, with offline play in mind.
-- **Iteration:** automated checks, visual captures, and human playtests to guide the next changes.
+| Area | Selected work and interests |
+| :--- | :--- |
+| **Industrial engineering & digitalization** | Technical catalogue tools, structured product data, engineering workflows, CAD automation and ERP-related data integration. Exploring rule-based product configuration. |
+| **Business software & process automation** | Desktop applications, inventory and operational tools, document processing, data validation and workflows that reduce repetitive work. |
+| **AI-assisted development & tooling** | Reusable agent workflows, task orchestration, repository governance, automated validation and human approval gates for controlled execution. |
+| **Interactive systems & game development** | Data-driven gameplay, persistent world state, multiplayer and dedicated-server foundations, telemetry, build pipelines and playtest tooling. |
+| **Mobile & applied technology** | Android prototypes, on-device gesture recognition, alternative interaction methods and privacy-conscious processing. |
+| **Data & digital products** | Analytical interfaces, configurable filters, local persistence, APIs and web applications that make information easier to use. |
 
-*An independent project in development, with gameplay and presentation still evolving.*
+### Engineering approach
 
-### Earlier work · Guachafita Games
+- Start with a real problem and define what a useful solution looks like.
+- Think in systems: data models, interfaces, rules, dependencies and failure modes.
+- Build a working slice early; use tests and feedback to guide iteration.
+- Automate repeatable tasks while keeping decisions, permissions and accountability explicit.
+- Choose technology for the problem, not the other way around.
 
-Through **Guachafita Games**, I worked on game prototypes in Godot and JavaScript, including a tower defense / RTS hybrid and a browser arcade game. That work covered configurable gameplay, combat and economy systems, touch interaction, telemetry, and playtest tooling.
+### Technology & tools
 
-### Selected work
+**Engineering and operations** — CAD · VBA · SAP Business One · SQL · n8n
 
-Most of my work lives in private repositories. Here is an overview by project type and technology.
+**Software and interfaces** — C# · .NET · WinForms · Python · JavaScript · HTML/CSS · Kotlin · Android
 
-| Project / area | Development work | Technologies |
-| :--- | :--- | :--- |
-| **Cooperative fantasy game** · in development | Typed gameplay systems and playable scenarios for a PC game. | Godot · GDScript |
-| **Tower defense / RTS prototype** | Configurable waves, tower placement, economy, combat systems, and playtest telemetry. | Godot · GDScript · JSON · Supabase |
-| **Browser arcade game** | Canvas gameplay, touch interaction, and release packaging. | JavaScript · HTML Canvas · CSS · esbuild |
-| **Inventory & billing application** | Stock, sales, purchasing, customer records, analytics, and a REST API with a companion PWA. | C# · .NET · WinForms · SQLite · REST |
-| **Android widget prototype** | Compose interfaces, local persistence, widget rendering, and scheduled background work. | Kotlin · Jetpack Compose · WorkManager |
-| **Fantasy MVP** | Baseball projection tables with computed metrics, configurable filters, saved views, and CSV export. | JavaScript · DataTables · HTML/CSS |
-| **Development tooling & workflows** | Build scripts, playtest captures, QA automation, and repeatable project handoffs. | Python · PowerShell · Git · GitHub |
+**Data and integration** — SQLite · Supabase · REST APIs · JSON
 
-### My development toolkit
+**Interactive systems** — Godot · GDScript · HTML Canvas
 
-**Games** &nbsp; `Godot` `GDScript` `JavaScript` `Canvas`
+**Development workflows** — Git · GitHub Actions · PowerShell · CI/testing · AI-assisted development
 
-**Applications** &nbsp; `C#` `.NET` `Kotlin` `Jetpack Compose` `HTML/CSS`
+### Where I'm heading
 
-**Data & tooling** &nbsp; `SQLite` `Supabase` `JSON` `REST APIs` `Python` `PowerShell` `Git`
+I'm especially interested in connecting software, engineering and intelligent automation into useful, maintainable products. Current exploration includes configurable engineering tools, more reliable agent-driven workflows, self-hosted services, and the intersection of digital and physical systems.
 
-### How I work
-
-- **Start with something usable.** Build a focused slice before expanding the scope.
-- **Keep complexity earned.** Use data-driven systems and automation where they solve a concrete problem.
-- **Check behavior and experience.** Automated tests cover objective behavior; people judge usability and game feel.
-- **Iterate across the whole product.** Gameplay, UI, persistence, telemetry, and tooling all contribute to the result.
+Most of my work is maintained in private repositories. This profile describes the types of problems I work on and the systems I build, without disclosing proprietary code, internal data or unreleased product details.
 
 ---
-
 <p align="center">
   <a href="README.es.md">Leer en español</a>
 </p>
